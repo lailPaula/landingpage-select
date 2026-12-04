@@ -113,6 +113,7 @@
         );
         a.style.setProperty("--stagger", `${idx * 70}ms`);
         a.style.setProperty("--rim-delay", `${-(idx + 1) * 1.4}s`);
+        a.style.setProperty("--float-delay", `${-(idx * 0.95 + 2.0).toFixed(2)}s`);
         a.href = safeUrl(item.url);
         a.target = "_blank";
         a.rel = "noopener noreferrer";
@@ -150,6 +151,7 @@
         const a = createEl("a", "glass-card utility-card");
         a.style.setProperty("--stagger", `${idx * 70}ms`);
         a.style.setProperty("--rim-delay", `${-(idx + 4) * 1.3}s`);
+        a.style.setProperty("--float-delay", `${-(idx * 0.9 + 4.4).toFixed(2)}s`);
         a.href = safeUrl(item.url);
         a.target = "_blank";
         a.rel = "noopener noreferrer";
