@@ -6,7 +6,6 @@
  */
 window.SELECT_CONFIG = {
   brand: {
-    pill: "Select PCBuild",
     statusText: "São Luís, MA · Online",
     headline: "Bem-vindo à Select PCBuild!",
     subheadline:

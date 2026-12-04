@@ -63,7 +63,6 @@
       if (node && value) node.textContent = value;
     };
 
-    setText("brand-pill", brand.pill);
     setText("status-text", brand.statusText);
     setText("hero-headline", brand.headline);
     setText("hero-subheadline", brand.subheadline);
