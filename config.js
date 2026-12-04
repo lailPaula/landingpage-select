@@ -22,7 +22,6 @@ window.SELECT_CONFIG = {
     title: "Acessar Loja Select PC Build",
     subtitle: "PCs montados, hardware selecionado e configurações sob medida",
     url: "https://selectpcbuild.com.br",
-    badge: "Site oficial",
   },
 
   // Lista principal de links
